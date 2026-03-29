@@ -6,7 +6,6 @@ public sealed record UnleashedSettings
 {
     public string ApiId   { get; init; } = string.Empty;
     public string ApiKey  { get; init; } = string.Empty;
-    public string BaseUrl { get; init; } = "https://api.unleashedsoftware.com";
 }
 
 public sealed record ShipmentSettings

@@ -37,7 +37,6 @@ All configuration is held in `appsettings.json`. Replace the placeholder values 
   "Unleashed": {
     "ApiId":   "YOUR_API_ID",
     "ApiKey":  "YOUR_API_KEY",
-    "BaseUrl": "https://api.unleashedsoftware.com"
   },
   "Shipment": {
     "SalesOrderNumber": "YOUR_SALES_ORDER_NUMBER",
@@ -119,10 +118,9 @@ it to the URL without signing will result in a 403 Forbidden response.
 
 ---
 
-## Targeting the Sandbox Environment
+## Sandbox vs Production
 
-To run against the Unleashed sandbox, update `BaseUrl` in `appsettings.json`:
-
-```json
-"BaseUrl": "https://api.sandbox.unleashedsoftware.com"
-```
+The API endpoint is always `https://api.unleashedsoftware.com`. Whether the request
+is routed to your sandbox or production account is determined by the API ID and Key you
+supply. Use your sandbox credentials to test and your production credentials to go live —
+no other configuration change is required.

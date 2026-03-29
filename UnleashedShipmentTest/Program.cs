@@ -33,7 +33,7 @@ var services = new ServiceCollection();
 services
     .AddHttpClient(nameof(UnleashedApiClient), client =>
     {
-        client.BaseAddress = new Uri(unleashedSettings.BaseUrl);
+        client.BaseAddress = new Uri("https://api.unleashedsoftware.com");
         client.DefaultRequestHeaders.Add("api-auth-id", unleashedSettings.ApiId);
         client.DefaultRequestHeaders.Add("Accept", "application/json");
     });
